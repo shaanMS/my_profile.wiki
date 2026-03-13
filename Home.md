@@ -11,10 +11,7 @@ ____
 
 ## 🎯 Welcome Message
 
-> **"Empowering the next generation of tech leaders with industry-ready skills in Python, AI, and Cybersecurity"**
-
-नमस्ते! मैं **Shaan Mohammad Siddiqui** हूँ - एक Backend-focused Full-Stack Developer और Cybersecurity Instructor. मैं BCA, MCA, B.Sc (CS), B.Tech और अन्य IT students को **online और offline** mode mein professional training provide karta hoon.
-
+> 
 ---
 
 ## 🌟 Why Choose My Academy?
